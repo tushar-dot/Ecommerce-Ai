@@ -25,7 +25,7 @@ AI-Ecommerce/
 
 ## 💻 Tech Stack
 - **Backend:** Spring Boot, Spring AI, PostgreSQL, PgVector(embedding)
-- **Frontend:** React/Angular/Vue  
+- **Frontend:** React 
 - **AI Models:** Ollama (Mistral + Nomic), Stability AI (Image gen)  
 
 ---
